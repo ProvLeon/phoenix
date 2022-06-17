@@ -6,6 +6,8 @@ import subprocess
 import re
 
 
+import utils.transport
+import utils.session
 print("current working directory is: ", os.getcwd())
 STATUS_FAILED = 'FAILED'
 SUCCESS_MESSAGE = 'ok'
