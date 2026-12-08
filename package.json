@@ -46,7 +46,7 @@
     "prepare": "husky install",
     "test": "gulp test",
     "buildonly": "gulp build",
-    "build": "node api.js && npm run buildonly && npm run createJSDocs && npm run test && npm run lint",
+    "build": "node init && npm run buildonly && npm run createJSDocs && npm run test && npm run lint",
     "clean": "gulp clean",
     "reset": "gulp reset",
     "release:dev": "gulp releaseDev",
